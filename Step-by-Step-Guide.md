@@ -42,8 +42,7 @@ Insert your github profile URL in the <a> "href" attribute bellow.
 ### 7-Demo
 - You can add a demo here GH supports images/ GIFs/videos.
 - It's recommended to use GIFs as they are more dynamic
-
-Review [learning resources](../Learning_Resources/README.md#demo) on how to create a demo.
+- Review [learning resources](../Learning_Resources/README.md#demo) on how to create a demo.
 
 ### 8-Contents Table
 - This section is optional, yet having a contents table helps keep your README readable and more professional.
