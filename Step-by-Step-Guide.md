@@ -42,19 +42,19 @@ Insert your github profile URL in the <a> "href" attribute bellow.
 ### 7-Demo
 - You can add a demo here GH supports images/ GIFs/videos.
 - It's recommended to use GIFs as they are more dynamic
-- Review [learning resources](../Learning_Resources/README.md#demo) on how to create a demo.
+- Review [learning resources](https://github.com/YousefIbrahimismail/Project-README-Template/tree/main/Learning_Resources) on how to create a demo.
 
 ### 8-Contents Table
 - This section is optional, yet having a contents table helps keep your README readable and more professional.
 
 - If you are not familiar with HTML, no worries we have all been there 
-- Review [learning resources](../Learning_Resources/README.md#contents-table) on how to create anchor links.
+- Review [learning resources](https://github.com/YousefIbrahimismail/Project-README-Template/tree/main/Learning_Resources) on how to create anchor links.
 
 ### 9-Project Roadmap
 - Add this section in case the project has different phases Under production or will be updated.
 
 - Under production or will be updated.
-- Review [learning resources](../Learning_Resources/README.md#project-roadmap) on how to create markdown checklist.
+- Review [learning resources](https://github.com/YousefIbrahimismail/Project-README-Template/tree/main/Learning_Resources) on how to create a markdown checklist.
 
 ### 10-Documentation
 - You may add any documentation or Wikis in this section.
